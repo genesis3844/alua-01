@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade - EduFuturo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 20px;
+            border-radius: 12px 12px 0 0;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 0.95em;
+            opacity: 0.9;
+        }
+
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 0 0 12px 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section:last-child {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            color: #667eea;
+            font-size: 1.5em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 12px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 12px;
+            text-align: justify;
+            color: #555;
+        }
+
+        a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #764ba2;
+            text-decoration: underline;
+        }
+
+        .form-section {
+            background-color: #f9f9f9;
+            padding: 30px;
+            border-radius: 8px;
+            margin-top: 30px;
+            border-left: 4px solid #667eea;
+        }
+
+        .form-section h3 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 1.3em;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+            font-weight: 500;
+        }
+
+        input[type="text"],
+        input[type="email"] {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 6px;
+            font-size: 1em;
+            transition: border-color 0.3s ease;
+            font-family: Arial, sans-serif;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 8px rgba(102, 126, 234, 0.2);
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            margin-top: 3px;
+            cursor: pointer;
+            accent-color: #667eea;
+        }
+
+        .checkbox-group label {
+            margin: 0;
+            cursor: pointer;
+            line-height: 1.5;
+        }
+
+        button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 14px 40px;
+            border: none;
+            border-radius: 6px;
+            font-size: 1.05em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            width: 100%;
+            max-width: 250px;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        footer p {
+            margin-bottom: 12px;
+            color: #ccc;
+            text-align: center;
+        }
+
+        footer a {
+            color: #667eea;
+        }
+
+        footer a:hover {
+            color: #764ba2;
+        }
+
+        .footer-links {
+            margin-top: 15px;
+        }
+
+        .footer-links a {
+            margin: 0 15px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            .container {
+                padding: 25px;
+            }
+
+            h2 {
+                font-size: 1.3em;
+            }
+
+            .form-section {
+                padding: 20px;
+            }
+
+            button {
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+
+            header {
+                padding: 25px 15px;
+            }
+
+            header h1 {
+                font-size: 1.6em;
+            }
+
+            .container {
+                padding: 15px;
+            }
+
+            h2 {
+                font-size: 1.1em;
+            }
+
+            .checkbox-group {
+                flex-direction: column;
+                gap: 8px;
+            }
+
+            input[type="checkbox"] {
+                margin-top: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <h1>Política de Privacidade</h1>
+            <p><strong>Última atualização:</strong> 24 de Maio de 2024</p>
+        </header>
+
+        <div class="container">
+            <div class="section">
+                <h2>1. Introdução</h2>
+                <p>A EduFuturo respeita a sua privacidade e está comprometida em proteger os seus dados pessoais. Esta Política de Privacidade descreve como coletamos, usamos, armazenamos e compartilhamos suas informações quando você utiliza nossos serviços.</p>
+            </div>
+
+            <div class="section">
+                <h2>2. Dados Coletados</h2>
+                <p>Coletamos as seguintes informações:</p>
+                <p><strong>Dados de Identificação:</strong> Nome, endereço de e-mail, número de telefone e informações de perfil.</p>
+                <p><strong>Dados de Navegação:</strong> Endereço IP, tipo de navegador, páginas visitadas e tempo de permanência.</p>
+                <p><strong>Dados de Cookies:</strong> Informações armazenadas em seu dispositivo para melhorar sua experiência.</p>
+            </div>
+
+            <div class="section">
+                <h2>3. Finalidade do Uso</h2>
+                <p>Utilizamos seus dados para:</p>
+                <p>Criar e gerenciar sua conta de usuário; Fornecer e melhorar nossos serviços; Enviar comunicações importantes sobre sua conta; Personalizar sua experiência; Cumprir obrigações legais e regulamentares.</p>
+            </div>
+
+            <div class="section">
+                <h2>4. Compartilhamento de Dados</h2>
+                <p>Não vendemos seus dados pessoais para terceiros. Compartilhamos informações apenas quando necessário para:</p>
+                <p>Cumprir obrigações legais; Proteger nossos direitos e segurança; Trabalhar com parceiros de confiança que processam dados em nosso nome.</p>
+            </div>
+
+            <div class="section">
+                <h2>5. Uso de Cookies</h2>
+                <p>Utilizamos cookies para melhorar sua experiência, incluindo:</p>
+                <p><strong>Cookies Essenciais:</strong> Necessários para o funcionamento do site.</p>
+                <p><strong>Cookies de Preferência:</strong> Armazenam suas preferências de navegação.</p>
+                <p><strong>Cookies de Análise:</strong> Ajudam-nos a entender como você usa nossos serviços.</p>
+            </div>
+
+            <div class="section">
+                <h2>6. Armazenamento e Segurança</h2>
+                <p>Seus dados são armazenados em servidores seguros com criptografia de ponta a ponta. Implementamos medidas de segurança rigorosas para proteger suas informações contra acesso não autorizado, alteração ou destruição.</p>
+            </div>
+
+            <div class="section">
+                <h2>7. Direitos do Usuário</h2>
+                <p>De acordo com a Lei Geral de Proteção de Dados (LGPD), você tem o direito de:</p>
+                <p>Acessar seus dados pessoais; Corrigir informações imprecisas; Excluir seus dados; Solicitar portabilidade de dados; Revogar seu consentimento.</p>
+                <p>Para exercer esses direitos, entre em contato conosco através do e-mail fornecido na seção de contato.</p>
+            </div>
+
+            <div class="section">
+                <h2>8. Contato</h2>
+                <p>Para dúvidas, solicitações ou reclamações sobre nossa Política de Privacidade, envie um e-mail para:</p>
+                <p><strong>E-mail:</strong> <a href="mailto:privacidade@edufuturo.com.br">privacidade@edufuturo.com.br</a></p>
+                <p>Responderemos sua solicitação dentro de 30 dias úteis.</p>
+            </div>
+
+            <div class="form-section">
+                <h3>Cadastro de Usuário</h3>
+                <form id="formCadastro" action="processar.php" method="POST" novalidate>
+                    <div class="form-group">
+                        <label for="nome">Nome Completo:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Endereço de E-mail:</label>
+                        <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com" required>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="aceitePolitica" name="aceitePolitica" required>
+                        <label for="aceitePolitica">Li e aceito a <a href="#" target="_blank">Política de Privacidade</a> e os <a href="#" target="_blank">Termos de Uso</a>.</label>
+                    </div>
+
+                    <button type="submit">Cadastrar</button>
+                </form>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 EduFuturo. Todos os direitos reservados.</p>
+            <div class="footer-links">
+                <a href="#politica-privacidade">Política de Privacidade</a> |
+                <a href="#termos-uso">Termos de Uso</a> |
+                <a href="mailto:contato@edufuturo.com.br">Contato</a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
